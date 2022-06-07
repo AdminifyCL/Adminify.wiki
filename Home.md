@@ -3,7 +3,8 @@ Bienvenido a la Wiki de PayAdmin - Desktop!
 
 ## Lista de contenidos
 
-- [Instalación](https://github.com/PayAdmin/payadmin-desktop/wiki/Instalaci%C3%B3n)
+- [Instalación](https://github.com/PayAdmin/payadmin-desktop/wiki/Instalaci%C3%B3n).
+- [Carpetas](https://github.com/PayAdmin/payadmin-desktop/wiki/Arquitectura-de-carpetas).
 
 ## Autores
 
