@@ -1,1 +1,2 @@
-Welcome to the payadmin-desktop wiki!
+# PayAdmin DesktopApp
+Welcome to the **payadmin-desktop** wiki!
